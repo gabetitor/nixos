@@ -1,0 +1,6 @@
+{ ... }:
+{
+  services.lact = {
+    enable = true;
+  };
+}
