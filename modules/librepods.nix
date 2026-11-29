@@ -1,0 +1,5 @@
+{ ... }:
+{
+  programs.librepods.enable = true;
+
+}

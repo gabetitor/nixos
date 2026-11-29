@@ -34,6 +34,7 @@
     protontricks
     signal-desktop
     fastfetch
+    gamemode
     tailscale
     mangohud
     nixd

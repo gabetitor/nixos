@@ -11,9 +11,11 @@
     ../../modules/virt.nix
     ../../modules/bluetooth.nix
     ../../modules/i18n.nix
+    ../../modules/librepods.nix
     ../../modules/netbird.nix
     ../../modules/pipewire.nix
     ../../modules/hyprland.nix
+    ../../modules/lact.nix
   ];
 
   nix.gc = {
@@ -73,6 +75,7 @@
     extraGroups = [
       "networkmanager"
       "wheel"
+      "librepods"
     ];
   };
 
