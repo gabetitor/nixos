@@ -24,24 +24,28 @@
   home.homeDirectory = "/home/mutate";
   home.shell.enableBashIntegration = true;
 
-  home.packages = with pkgs; [
+  home.packages = (with pkgs; [
     firefox
     spotify
     discord
     devenv
+    eddie
     anki
     plexamp
-    protontricks
+    qbittorrent
     signal-desktop
     fastfetch
     gamemode
     tailscale
     mangohud
     nixd
+    plezy
     zenity # for CLIs
     vscode-fhs
     wine
-  ];
+  ]) ++ (with pkgs-unstable; [
+    makemkv
+  ]);
 
   home.stateVersion = "25.11";
 }
