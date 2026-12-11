@@ -13,6 +13,7 @@
     ../../modules/i18n.nix
     ../../modules/librepods.nix
     ../../modules/netbird.nix
+    ../../modules/nh.nix
     ../../modules/pipewire.nix
     ../../modules/hyprland.nix
     ../../modules/lact.nix
